@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    width: 650px;
+    margin: 20px auto;
+    gap: 10px;
+    height: 400px;
+}
+
+.left-column{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+}
+
+.right-column{
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1;
+    gap: 10px;
+}
+
+.big{
+    background-color: slategray;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    height: calc(50% - 10px);
+    justify-content: center;
+    align-items: center;
+}
+
+.small{
+    background-color: slategray;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: calc(50% - 10px);
+    height: calc(25% - 20px);
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    height: 50px;
+    background-color: blue;
+    color: aliceblue;
+    line-height: 50px;
+    margin-bottom: 10px;
+}
+
+.container{
+    display: flex;
+    gap: 10px;
+    height: calc(100vh - 120px);
+    margin-bottom: 10px;
+}
+
+.sidebar{
+    background-color: darkseagreen;
+    color: aliceblue;
+    width: 25%;
+}
+
+.content{
+    background-color: brown;
+    color: aliceblue;
+    flex: 1;
+}
+
+.footer{
+    height: 50px;
+    color: aliceblue;
+    background-color: blueviolet;
+    line-height: 50px;
+}

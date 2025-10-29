@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: black; 
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 50px;
+    font-size: 0.9em;
+}
+
+.section1{
+    background-color: whitesmoke;
+    color: black;
+    margin: 5px 40% 0 14%;
+    border-radius: 5px;
+}
+
+.section2{
+    background-color: whitesmoke;
+    color: black;
+    margin: 5px 40% 0 14%;
+    border-radius: 5px;
+}
+
+.section1 .Readmore{
+    text-decoration: none;
+    color: deepskyblue;
+}
+footer{
+    background-color: black; 
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    color: white;
+}
